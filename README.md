@@ -1,16 +1,56 @@
-## Hi there 👋
 
-<!--
-**Anupbiswas1/Anupbiswas1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href='https://github.com/Anupbiswas1/'>
+ <img src="https://i.imghippo.com/files/Lg4984Bw.png" alt="" border="0">
+</a>
+<a href='https://anup-biswas.vercel.app'>
+ Visit My Portfolio
+</a>
+<br/>
+## About Me
+Welcome to my github profile, where futuristic design meets cutting-edge web development! I'm Arko, a passionate web developer who creates innovative digital experiences with a vision for the future.
 
-Here are some ideas to get you started:
+## Mission
+My mission is to code the web of tomorrow—creating responsive, dynamic, and user-friendly applications that push the boundaries of modern web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Technologies
+
+**Languages:**  
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) 
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white) 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Frameworks & Libraries:**  
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) 
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwind-css&logoColor=white) 
+![Node JS](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) 
+![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
+![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
+
+**Tools:**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) 
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white) 
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
+
+**Design:**  
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) 
+![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) 
+![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) 
+![Adobe Photoshop / PSD](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
+
+**Special Interests:**  
+AI Integration in Web Development, E-Commerce Platforms, Space & Tech Enthusiast
+
+## **GitHub Stats**
+[![Arko's GitHub stats](https://github-readme-stats.vercel.app/api?username=Anupbiswas1&theme=radical&hide_border=true)]
+[![Arko's Github Stats Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anupbiswas1&theme=radical&hide_border=true)
+## **Most Used Languages**
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anupbiswas1&layout=compact&theme=dark&hide_title=true)
+## **Profile Visits**
+![Profile Views](https://badges.pufler.dev/visits/Anupbiswas1/Anupbiswas1)
+
+
+
+Let's build the future together!
+
+"Coding is the architecture of the future."
